@@ -1,0 +1,130 @@
+* {
+    margin: 0
+}
+
+body {
+    background-color: #30313E;
+    background-image: url(carrito.png);
+    background-repeat: no-repeat;
+    background-size: 20cm;
+    background-position: right bottom;
+    background-attachment: fixed;
+    margin: 0;
+
+}
+
+
+
+header {
+    background-color: #9899A6;
+    color: #FFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+}
+
+.imagen {
+    width: 75px;
+    height: 40px;
+}
+
+.divehicle {
+    border: red solid 2px;
+    margin-top: 100px;
+    min-width: none;
+    min-height: 285px;
+    margin-right: 50px;
+}
+
+.divehicle2 {
+    margin-top: 100px;
+    min-width: none;
+    min-height: 285px;
+    margin-right: 50px;
+}
+
+.contenedorgris2 {
+    background-color: #30313E;
+}
+
+.contenido {
+    margin-left: 50px;
+    margin-top: 100px;
+
+}
+
+.imgs {
+    margin-top: 150px;
+    width: 500px;
+    height: 550px;
+}
+
+.contenido2 {
+    margin-left: 50px;
+    margin-top: 50px;
+
+}
+
+
+.section3 {
+    margin-top: 150px;
+}
+
+
+
+.contenedorgris {
+    background-color: #ddd;
+    width: 100%;
+}
+
+.margins {
+    margin-top: 150px;
+}
+
+header nav ul {
+    max-height: 40px;
+}
+
+.foot {
+    margin-top: 175px;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 10px;
+
+
+}
+
+@media (min-width: 577px) {
+    header nav ul {
+        max-height: 40px;
+    }
+}
+
+@media (max-width: 576px) {
+    header nav ul li {
+        display: inline-block;
+        padding: 10px;
+        max-height: 10px;
+        max-width: 84px;
+    }
+
+    header nav ul {
+        max-height: 70px;
+    }
+
+    .carta {
+        width: 18rem;
+        display: flex;
+        justify-content: center;
+        margin-left: 30px;
+    }
+
+}
+
+.navcolor {
+    background-color: #9899A6;
+}
+

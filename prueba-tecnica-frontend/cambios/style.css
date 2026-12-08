@@ -1,0 +1,539 @@
+/* ========== VARIABLES (colores) ========== */
+:root {
+    --color-bg: #0F1720;
+    /* Fondo general */
+    --color-surface: #1A2535;
+    /* Fondo de tarjetas */
+    --color-footer: #131D2A;
+    /* Fondo del pie de página */
+    --color-accent: #FFB347;
+    /* Ámbar para destacar */
+    --color-text: #FFFFFF;
+    /* Texto principal */
+    --color-muted: #94A3B8;
+    /* Texto secundario */
+    --color-on-accent: #0F1720;
+    /* Texto sobre ámbar */
+    --color-error: #FF6B6B;
+    /* Correo inválido */
+}
+
+/* ========== GENERALES ========== */
+html {
+    scroll-behavior: smooth;
+    /* Desplazamiento suave */
+}
+
+body {
+    background-color: var(--color-bg);
+    /* Fondo de la página */
+    color: var(--color-text);
+    /* Color del texto */
+    font-family: 'Poppins', sans-serif;
+    /* Tipo de letra */
+}
+
+h1 {
+    margin-bottom: 30px;
+    /* Espacio debajo */
+    font-weight: 800;
+    /* Grosor de la letra */
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    /* Tamaño flexible */
+}
+
+h2 {
+    font-weight: 800;
+    /* Grosor de la letra */
+    font-size: clamp(1.5rem, 4vw, 2.25rem);
+    /* Tamaño flexible */
+}
+
+.texto-acento {
+    color: var(--color-accent);
+    /* Texto en ámbar */
+}
+
+.etiqueta {
+    display: inline-block;
+    /* Ocupa solo su contenido */
+    background-color: var(--color-surface);
+    /* Fondo de la etiqueta */
+    color: var(--color-accent);
+    /* Texto ámbar */
+    font-size: 12px;
+    /* Tamaño de letra */
+    font-weight: 700;
+    /* Negrita */
+    padding: 4px 12px;
+    /* Espacio interno */
+    border-radius: 50px;
+    /* Forma de píldora */
+    margin-bottom: 16px;
+    /* Espacio debajo */
+}
+
+.enviar {
+    border-radius: 50px;
+    /* Bordes redondos */
+    padding: 10px 20px;
+    /* Espacio interno */
+    border: 1px solid var(--color-muted);
+    /* Borde del campo */
+    background-color: transparent;
+    /* Sin fondo */
+    color: var(--color-text);
+    /* Color al escribir */
+    margin-top: 20px;
+    /* Espacio arriba */
+}
+
+.boton {
+    border-radius: 50px;
+    /* Bordes redondos */
+    padding: 10px 24px;
+    /* Espacio interno */
+    border: none;
+    /* Sin borde */
+    background-color: var(--color-accent);
+    /* Fondo ámbar */
+    color: var(--color-on-accent);
+    /* Texto oscuro */
+    font-weight: 600;
+    /* Seminegrita */
+    margin-top: 20px;
+    /* Espacio arriba */
+}
+
+.enviar,
+.boton {
+    width: 100%;
+    /* Apilados en móvil */
+    min-height: 2.75rem;
+    /* Área táctil */
+}
+
+.form-error {
+    display: none;
+    /* Oculto al inicio */
+    color: var(--color-error);
+    /* Texto rojo */
+}
+
+.enviar:user-invalid {
+    border-color: var(--color-error);
+    /* Borde rojo */
+}
+
+.enviar:user-invalid~.form-error {
+    display: block;
+    /* Muestra el error */
+}
+
+/* ========== ESTADOS ========== */
+a,
+button,
+input,
+summary {
+    transition: 0.2s;
+    /* Cambio suave */
+}
+
+a:hover,
+button:hover,
+summary:hover {
+    opacity: 0.8;
+    /* Mouse encima */
+}
+
+a:active,
+button:active,
+summary:active {
+    opacity: 0.6;
+    /* Al presionar */
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--color-text);
+    /* Borde de foco */
+    outline-offset: 2px;
+    /* Separación */
+}
+
+.boton-acento,
+.nav-link,
+.btn,
+summary {
+    min-height: 2.75rem;
+    /* Área táctil */
+    align-content: center;
+    /* Centra el texto */
+}
+
+/* ========== NAVBAR ========== */
+#nav {
+    background-color: var(--color-bg);
+    /* Fondo del menú */
+}
+
+/* ========== HERO ========== */
+#hero {
+    position: relative;
+    /* Referencia para el círculo */
+    overflow: hidden;
+    /* Recorta lo que sobresale */
+    text-align: center;
+    /* Centra el contenido */
+    padding-top: 5%;
+    /* Espacio arriba */
+    padding-bottom: 7%;
+    /* Espacio abajo */
+    padding-inline: 1rem;
+    /* Espacio a los lados */
+    background: repeating-linear-gradient(45deg, transparent 0 20px, rgb(255 255 255 / 0.04) 20px 21px);
+    /* Líneas diagonales */
+}
+
+#hero p {
+    color: var(--color-muted);
+    /* Párrafo gris */
+}
+
+.circulo-degradado {
+    position: absolute;
+    /* Posición libre */
+    top: -300px;
+    /* Lo sube */
+    left: 55%;
+    /* Lo mueve a la derecha */
+    transform: translateX(-60%);
+    /* Ajusta el centrado */
+    width: 600px;
+    /* Ancho */
+    height: 600px;
+    /* Alto */
+    background: radial-gradient(circle, var(--color-accent), transparent 70%);
+    /* Resplandor */
+    opacity: 0.25;
+    /* Transparencia */
+    z-index: -1;
+    /* Va detrás del texto */
+}
+
+/* ========== NOSOTROS ========== */
+#nosotros {
+    padding-bottom: 7%;
+    /* Espacio abajo */
+}
+
+#nosotros p {
+    color: var(--color-muted);
+    /* Párrafo gris */
+}
+
+.boton-acento {
+    display: inline-block;
+    /* Permite dar tamaño */
+    background-color: var(--color-accent);
+    /* Fondo ámbar */
+    color: var(--color-on-accent);
+    /* Texto oscuro */
+    font-weight: 700;
+    /* Negrita */
+    padding: 10px 24px;
+    /* Espacio interno */
+    border-radius: 50px;
+    /* Bordes redondos */
+    text-decoration: none;
+    /* Sin subrayado */
+}
+
+.imagen-redonda {
+    border-radius: 20px;
+    /* Esquinas redondas */
+}
+
+/* ========== ESPACIOS ========== */
+#espacios {
+    padding-bottom: 7%;
+    /* Espacio abajo */
+}
+
+#espacios p {
+    color: var(--color-muted);
+    /* Párrafos grises */
+}
+
+.tarjeta {
+    display: flex;
+    /* Ícono y texto en fila */
+    align-items: center;
+    /* Centrado vertical */
+    gap: 16px;
+    /* Separación interna */
+    background-color: var(--color-surface);
+    /* Fondo de tarjeta */
+    border-radius: 16px;
+    /* Esquinas redondas */
+    padding: 20px;
+    /* Espacio interno */
+    margin-bottom: 16px;
+    /* Separa las tarjetas */
+}
+
+.tarjeta h3 {
+    font-size: 16px;
+    /* Tamaño del título */
+    font-weight: 700;
+    /* Negrita */
+    margin: 0 0 4px;
+    /* Solo espacio abajo */
+    color: var(--color-text);
+    /* Título blanco */
+}
+
+.tarjeta p {
+    font-size: 14px;
+    /* Tamaño de letra */
+    margin: 0;
+    /* Sin margen */
+    color: var(--color-muted);
+    /* Texto gris */
+}
+
+.icono {
+    flex-shrink: 0;
+    /* No se encoge */
+    width: 40px;
+    /* Ancho */
+    height: 40px;
+    /* Alto */
+    border-radius: 50%;
+    /* Forma circular */
+    background-color: var(--color-accent);
+    /* Fondo ámbar */
+    color: var(--color-on-accent);
+    /* Ícono oscuro */
+    display: flex;
+    /* Activa flexbox */
+    align-items: center;
+    /* Centrado vertical */
+    justify-content: center;
+    /* Centrado horizontal */
+}
+
+/* ========== PREGUNTAS FRECUENTES ========== */
+#frecuentes {
+    padding-bottom: 7%;
+    /* Espacio abajo */
+}
+
+#frecuentes p {
+    color: var(--color-muted);
+    /* Párrafo gris */
+}
+
+summary {
+    cursor: pointer;
+    /* Mano al pasar */
+    border-bottom: 1px solid var(--color-muted);
+    /* Línea separadora */
+}
+
+/* ========== OPINIONES ========== */
+#testimonios {
+    padding-bottom: 7%;
+    /* Espacio abajo */
+}
+
+.carrusel {
+    display: flex;
+    /* Tarjetas en fila */
+    gap: 16px;
+    /* Separación */
+    overflow-x: auto;
+    /* Desplazamiento horizontal */
+    scroll-snap-type: x mandatory;
+    /* Se detiene en cada tarjeta */
+    scroll-behavior: smooth;
+    /* Movimiento suave */
+}
+
+.opinion {
+    background-color: var(--color-surface);
+    /* Fondo de tarjeta */
+    border-radius: 16px;
+    /* Esquinas redondas */
+    padding: 24px;
+    /* Espacio interno */
+}
+
+.carrusel .opinion {
+    flex: 0 0 100%;
+    /* Una tarjeta en móvil */
+    scroll-snap-align: start;
+    /* Punto de parada */
+}
+
+.opinion figure,
+.opinion blockquote {
+    margin: 0;
+    /* Sin margen extra */
+}
+
+.opinion-cabecera {
+    display: flex;
+    /* Avatar y nombre en fila */
+    align-items: center;
+    /* Centrado vertical */
+    gap: 12px;
+    /* Separación */
+}
+
+.opinion small {
+    color: var(--color-muted);
+    /* Cargo en gris */
+}
+
+.opinion p {
+    color: var(--color-muted);
+    /* Opinión en gris */
+    font-size: 14px;
+    /* Tamaño de letra */
+    margin: 16px 0 0;
+    /* Solo espacio arriba */
+}
+
+.avatar {
+    flex-shrink: 0;
+    /* No se encoge */
+    width: 44px;
+    /* Ancho */
+    height: 44px;
+    /* Alto */
+    border-radius: 50%;
+    /* Forma circular */
+    background-color: var(--color-accent);
+    /* Fondo ámbar */
+    color: var(--color-on-accent);
+    /* Iniciales oscuras */
+    font-weight: 700;
+    /* Negrita */
+    display: flex;
+    /* Activa flexbox */
+    align-items: center;
+    /* Centrado vertical */
+    justify-content: center;
+    /* Centrado horizontal */
+}
+
+.opinion.destacada {
+    background-color: var(--color-accent);
+    /* Tarjeta ámbar */
+}
+
+.opinion.destacada strong,
+.opinion.destacada small,
+.opinion.destacada p {
+    color: var(--color-on-accent);
+    /* Texto oscuro */
+}
+
+.opinion.destacada .avatar {
+    background-color: var(--color-bg);
+    /* Avatar oscuro */
+    color: var(--color-accent);
+    /* Iniciales ámbar */
+}
+
+.indicadores {
+    display: flex;
+    /* Puntos en fila */
+    justify-content: center;
+    /* Los centra */
+    gap: 10px;
+    /* Separación */
+    margin-top: 24px;
+    /* Espacio arriba */
+}
+
+.indicadores a {
+    width: 2.75rem;
+    /* Ancho táctil */
+    height: 2.75rem;
+    /* Alto táctil */
+    padding: 1rem;
+    /* Deja el punto pequeño */
+    background-clip: content-box;
+    /* Pinta solo el centro */
+    border-radius: 50%;
+    /* Forma circular */
+    background-color: var(--color-accent);
+    /* Color ámbar */
+    opacity: 0.5;
+    /* Semitransparente */
+}
+
+/* ========== PRECIOS ========== */
+#precios {
+    padding-bottom: 7%;
+    /* Espacio abajo */
+}
+
+.plan {
+    background-color: var(--color-surface);
+    /* Fondo del plan */
+    border-radius: 20px;
+    /* Esquinas redondas */
+}
+
+.plan.destacado {
+    background-color: var(--color-accent);
+    /* Plan en ámbar */
+    color: var(--color-on-accent);
+    /* Texto oscuro */
+}
+
+.plan.destacado a:focus-visible {
+    outline-color: var(--color-bg);
+    /* Foco visible sobre ámbar */
+}
+
+/* ========== FOOTER ========== */
+#footer {
+    background-color: var(--color-footer);
+    /* Fondo del pie */
+    color: var(--color-muted);
+    /* Texto gris */
+}
+
+#footer .nav-link {
+    color: var(--color-muted);
+    /* Enlaces grises */
+}
+
+/* ========== TABLET ========== */
+@media (min-width: 768px) {
+
+    .enviar,
+    .boton {
+        width: auto;
+        /* En la misma fila */
+    }
+}
+
+/* ========== ESCRITORIO ========== */
+@media (min-width: 1024px) {
+    .carrusel .opinion {
+        flex: 1;
+        /* Tres tarjetas visibles */
+    }
+
+    .indicadores {
+        display: none;
+        /* Oculta los puntos */
+    }
+}

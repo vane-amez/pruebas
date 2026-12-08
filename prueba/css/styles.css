@@ -1,0 +1,61 @@
+header {
+    background-color: #30313E;
+    color: #9899A6;
+    padding: 12px;
+}
+
+#menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.descarga {}
+
+.contenedor-section-1 {
+    background-color: #30313E;
+}
+
+.titulo {
+    background-color: #d8d9dd;
+}
+
+.container-section-2 {
+    background-color: #dfe0eb;
+}
+
+.contenedor-gris {
+    background-color: #30313E;
+}
+
+.contenedor-blanco {
+    border-color: rgb(192, 81, 81);
+    border-style: groove;
+}
+
+.solution {
+    background-color: #d8d9dd;
+}
+
+.clientes {
+    background-color: #444552;
+}
+
+.articulos {
+    background-color: #d8d9dd;
+}
+
+.ultima {
+    background-color: rgb(9, 12, 41);
+    color: white;
+}
+
+.footer {
+    background-color: rgb(9, 12, 41);
+}
